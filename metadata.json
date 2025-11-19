@@ -1,0 +1,5 @@
+{
+  "name": " React.io Survivor",
+  "description": "A high-performance top-down 2D battle royale shooter inspired by surviv.io. Features a custom game engine using HTML5 Canvas, simulated independent bot agents, and Google Gemini integration for dynamic bot trash-talking and commentary.",
+  "requestFramePermissions": []
+}
